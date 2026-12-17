@@ -13,16 +13,13 @@ I like AI that is mathematical, controllable, visual, open-source, and useful.
 ## Coding projects
 
 **EchoTorch** — Reservoir Computing with PyTorch  
-**Pixel Prism** — symbolic math and visual effects for education  
+**PixelPrism** — Symbolic math and visual effects for education  
 **cashwarrior** — Manage your money in the terminal 
 
 ## Research projects
 
 **Migrate** — Generative models and SBI applied to sismic inversion problems
-
-**BoardWorld** — Structured games and languages GPT-like models for mechanical explainability
-
-**WorldLab** - Theoretical research on world models, based on Reservoir Computing and JEPA. 
+**WorldLab** — Theoretical research on world models, based on Reservoir Computing and JEPA. 
 
 ## Other projects
 
