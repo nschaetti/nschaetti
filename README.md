@@ -22,7 +22,7 @@ I like AI that is mathematical, controllable, visual, open-source, and useful.
 
 **BoardWorld** — Structured games and languages GPT-like models for mechanical explainability
 
-**XWorlModels** — Theoretical research on world models, based on Reservoir Computing and JEPA. 
+**WorldLab** - Theoretical research on world models, based on Reservoir Computing and JEPA. 
 
 ## Other projects
 
